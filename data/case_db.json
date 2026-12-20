@@ -1,0 +1,62 @@
+[
+  {
+    "case_id": "C-2331",
+    "defect_type": "Gear Tooth Crack",
+    "image_path": "data/seed_cases/gear_crack_01.jpg",
+    "known_root_cause": "Overheating during Heat Treatment"
+  },
+  {
+    "case_id": "C-2340",
+    "defect_type": "Gear Tooth Crack",
+    "image_path": "data/seed_cases/gear_crack_02.jpg",
+    "known_root_cause": "Fatigue loading beyond rated torque"
+  },
+  {
+    "case_id": "C-1187",
+    "defect_type": "Surface Scratch",
+    "image_path": "data/seed_cases/scratch_01.jpg",
+    "known_root_cause": "Improper handling during transport"
+  },
+  {
+    "case_id": "C-1190",
+    "defect_type": "Surface Scratch",
+    "image_path": "data/seed_cases/scratch_02.jpg",
+    "known_root_cause": "Abrasive contamination on conveyor belt"
+  },
+  {
+    "case_id": "C-3005",
+    "defect_type": "Contamination",
+    "image_path": "data/seed_cases/contamination_01.jpg",
+    "known_root_cause": "Coolant leak onto component surface"
+  },
+  {
+    "case_id": "C-3012",
+    "defect_type": "Contamination",
+    "image_path": "data/seed_cases/contamination_02.jpg",
+    "known_root_cause": "Inadequate cleaning between process stages"
+  },
+  {
+    "case_id": "C-4421",
+    "defect_type": "Deformation",
+    "image_path": "data/seed_cases/deformation_01.jpg",
+    "known_root_cause": "Excessive clamping pressure during fixturing"
+  },
+  {
+    "case_id": "C-4430",
+    "defect_type": "Deformation",
+    "image_path": "data/seed_cases/deformation_02.jpg",
+    "known_root_cause": "Die misalignment during stamping"
+  },
+  {
+    "case_id": "C-5117",
+    "defect_type": "Discoloration",
+    "image_path": "data/seed_cases/discoloration_01.jpg",
+    "known_root_cause": "Localized overheating during welding"
+  },
+  {
+    "case_id": "C-5120",
+    "defect_type": "Discoloration",
+    "image_path": "data/seed_cases/discoloration_02.jpg",
+    "known_root_cause": "Oxidation from prolonged humidity exposure"
+  }
+]

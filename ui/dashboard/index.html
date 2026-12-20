@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Anomaly Detection & Root Cause Dashboard</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar__title">
+      <span class="topbar__eyebrow">Image-Based Anomaly Detection</span>
+      <h1>Root Cause Dashboard</h1>
+    </div>
+    <div class="topbar__meta" id="meta-block"></div>
+  </header>
+
+  <main class="grid">
+
+    <section class="card card--image" id="image-card">
+      <h2>Input Image</h2>
+      <div class="image-wrap">
+        <img id="input-image" src="" alt="Input component image" />
+        <div class="image-wrap__crop" id="defect-crop"></div>
+      </div>
+      <div class="meta-table" id="metadata-table"></div>
+    </section>
+
+    <section class="card card--pipeline" id="pipeline-card">
+      <h2>AI Workflow</h2>
+      <ol class="pipeline" id="pipeline-list"></ol>
+    </section>
+
+    <section class="card card--results">
+      <h2>Output</h2>
+
+      <div class="result-row">
+        <div class="result-box" id="heatmap-box">
+          <h3>Anomaly Heatmap</h3>
+          <div class="heatmap-wrap">
+            <img id="heatmap-image" src="" alt="Anomaly heatmap" />
+            <div class="heatmap-scale">
+              <span>High</span>
+              <div class="heatmap-scale__bar"></div>
+              <span>Low</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="result-box" id="defect-box">
+          <h3>Defect Type</h3>
+          <p class="defect-name" id="defect-name">—</p>
+          <p class="confidence" id="defect-confidence">—</p>
+        </div>
+      </div>
+
+      <div class="result-box" id="score-box">
+        <h3>Anomaly Score</h3>
+        <div class="score-readout">
+          <span class="score-value" id="score-value">0.00</span>
+          <span class="score-max">/ 1.00</span>
+        </div>
+        <div class="score-bar">
+          <div class="score-bar__fill" id="score-bar-fill"></div>
+        </div>
+        <div class="score-bar__labels"><span>0</span><span>0.5</span><span>1.0</span></div>
+      </div>
+
+      <div class="result-row">
+        <div class="result-box" id="root-cause-box">
+          <h3>Root Cause (Top 1)</h3>
+          <p class="root-cause-title" id="root-cause-title">—</p>
+          <p class="confidence" id="root-cause-confidence">—</p>
+        </div>
+
+        <div class="result-box" id="action-box">
+          <h3>Recommended Action</h3>
+          <p id="action-text">—</p>
+          <p class="priority" id="action-priority">—</p>
+        </div>
+      </div>
+
+      <div class="result-row">
+        <div class="result-box" id="insights-box">
+          <h3>Key Insights</h3>
+          <ul id="insights-list"></ul>
+        </div>
+
+        <div class="result-box" id="confidence-box">
+          <h3>Confidence Breakdown</h3>
+          <div id="confidence-list"></div>
+        </div>
+      </div>
+
+      <div class="summary-bar" id="summary-bar">
+        <div>
+          <h3>Summary</h3>
+          <p id="summary-text"></p>
+        </div>
+        <div class="summary-bar__overall">
+          <span>Overall Confidence</span>
+          <strong id="summary-overall">0%</strong>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/render.js"></script>
+</body>
+</html>
